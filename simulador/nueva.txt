@@ -1,0 +1,49 @@
+cerca     cajas=333 seg=67 montones=55 leido=51 cantidad exacta=52 montones de mas=2 oscuros=2 pregunta=2
+normal    cajas=568 seg=89 montones=91 leido=89 cantidad exacta=89 pregunta=1 montones de mas=1 no visto=1
+mala_luz  cajas=555 seg=105 montones=104 leido=69 cantidad exacta=73 pregunta=28 montones de mas=8 oscuros=2 MAL LEIDO=2 no visto=3
+torcida   cajas=585 seg=74 montones=104 leido=90 cantidad exacta=91 pregunta=5 oscuros=7 montones de mas=6 no visto=1 MAL LEIDO=1
+normal 500: C-EXV 8 negro x3 sin leer
+mala_luz 500: C-EXV 8 magenta x2 sin leer
+torcida 500: C-EXV 8 magenta x3 sin leer
+cerca 502: C-EXV 8 amarillo x4 sin leer
+mala_luz 502: C-EXV 64L cian x8 -> C-EXV 51 (2 leidas de 4)
+mala_luz 502: C-EXV 64 cian x2 sin leer
+mala_luz 502: C-EXV 51L cian x1 sin leer
+mala_luz 502: C-EXV 58 negro x3 sin leer
+mala_luz 502: C-EXV 28 negro x2 sin leer
+mala_luz 502: C-EXV 64L negro x4 sin leer
+torcida 502: T01 magenta x2 sin leer
+torcida 502: C-EXV 34 cian x3 NO VISTO (1)
+normal 503: T01 negro x1 NO VISTO (0)
+mala_luz 503: C-EXV 67 cian x4 -> T01 (5 leidas de 5)
+mala_luz 503: C-EXV 58L negro x1 sin leer
+torcida 503: C-EXV 8 negro x4 sin leer
+cerca 504: C-EXV 8 amarillo x4 sin leer
+mala_luz 504: C-EXV 59 cian x7 sin leer
+mala_luz 504: C-EXV 52 amarillo x7 sin leer
+mala_luz 504: C-EXV 58L negro x12 sin leer
+mala_luz 504: C-EXV 67 amarillo x2 NO VISTO (0)
+mala_luz 504: C-EXV 55 amarillo x5 sin leer
+mala_luz 504: C-EXV 28 cian x5 sin leer
+mala_luz 504: T10L amarillo x6 sin leer
+mala_luz 504: C-EXV 28 amarillo x6 NO VISTO (2)
+mala_luz 504: C-EXV 59 magenta x11 NO VISTO (5)
+mala_luz 504: C-EXV 29 cian x2 sin leer
+mala_luz 504: C-EXV 48 amarillo x2 sin leer
+mala_luz 504: C-EXV 65 magenta x4 sin leer
+mala_luz 504: C-EXV 60 cian x3 sin leer
+mala_luz 504: C-EXV 49 cian x4 sin leer
+mala_luz 504: C-EXV 60 amarillo x7 sin leer
+mala_luz 504: C-EXV 58L amarillo x7 sin leer
+mala_luz 504: C-EXV 52 magenta x1 sin leer
+mala_luz 504: C-EXV 52 negro x3 sin leer
+mala_luz 504: C-EXV 47 cian x4 sin leer
+mala_luz 504: C-EXV 55 cian x4 sin leer
+mala_luz 504: C-EXV 48 cian x4 sin leer
+mala_luz 504: C-EXV 52 cian x8 sin leer
+mala_luz 504: C-EXV 58 cian x5 sin leer
+mala_luz 504: T10L cian x4 sin leer
+torcida 504: C-EXV 28 cian x6 sin leer
+torcida 504: C-EXV 58L amarillo x2 -> C-EXV 65 (2 leidas de 2)
+torcida 504: C-EXV 65 negro x8 sin leer
+20 estanterias en 61 s
