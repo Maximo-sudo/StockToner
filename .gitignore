@@ -1,0 +1,26 @@
+# Datos de verdad: no salen de este PC
+*.db
+stock.txt
+*.log
+referencia.npz
+anotada.jpg
+
+# Fotos reales de la estantería (el trabajo, y sale gente)
+*.jpg
+*.jpeg
+estanteria.webp
+fotos/
+
+# Maquetas generadas: no son capturas de la app
+imagenes/
+
+# Pruebas y copias de antes
+prueba-app/
+respaldo-*/
+
+# Lo que no es código
+.venv/
+__pycache__/
+*.pyc
+*.zip
+*.pdf
