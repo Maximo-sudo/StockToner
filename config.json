@@ -1,0 +1,105 @@
+{
+  "camara": 0,
+  "resolucion": [
+    1920,
+    1080
+  ],
+  "intervalo_segundos": 60,
+  "lecturas_para_suavizar": 3,
+  "base_datos": "stock.db",
+  "catalogo": [
+    "C-EXV 49",
+    "C-EXV 51",
+    "C-EXV 51L",
+    "C-EXV 55"
+  ],
+  "minimos": {
+    "C-EXV 55 cian": 4,
+    "C-EXV 55 magenta": 4,
+    "C-EXV 55 amarillo": 4,
+    "C-EXV 55 negro": 4,
+    "C-EXV 51 negro": 4,
+    "C-EXV 51L cian": 4,
+    "C-EXV 51L magenta": 4,
+    "C-EXV 51L amarillo": 4
+  },
+  "huecos": [],
+  "pegatina_pedir": {
+    "activa": true,
+    "h": [
+      [
+        40,
+        75
+      ]
+    ],
+    "s_min": 120,
+    "v_min": 120,
+    "fraccion_visible": 0.01
+  },
+  "aruco": {
+    "activo": false,
+    "diccionario": "DICT_4X4_50",
+    "salida": [
+      1600,
+      1000
+    ]
+  },
+  "avisos": {
+    "ntfy_url": "",
+    "sin_lecturas_minutos": 10,
+    "no_cuadra_lecturas": 3
+  },
+  "ocr": true,
+  "ocr_escala": 2.0,
+  "ocr_girado": true,
+  "alias_texto": {
+    "PON-AQUI-TEXTO-DE-LA-CAJA": "MODELO DE TONER"
+  },
+  "colores": {
+    "cian": {
+      "h": [
+        [
+          80,
+          104
+        ]
+      ],
+      "s_min": 90,
+      "v_min": 90
+    },
+    "magenta": {
+      "h": [
+        [
+          150,
+          178
+        ]
+      ],
+      "s_min": 80,
+      "v_min": 90
+    },
+    "amarillo": {
+      "h": [
+        [
+          18,
+          38
+        ]
+      ],
+      "s_min": 90,
+      "v_min": 120
+    }
+  },
+  "fondo": {
+    "s_max": 60,
+    "v_min": 140
+  },
+  "negro": {
+    "v_max": 80,
+    "fondo_v_min": 130
+  },
+  "marca": {
+    "area_min_px": 12,
+    "area_max_fraccion": 0.01,
+    "alargamiento_max": 4.5,
+    "relleno_min": 0.5,
+    "distancia_etiqueta": 6
+  }
+}
