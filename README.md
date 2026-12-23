@@ -7,6 +7,12 @@ pantalla, en un registro y, si se quiere, en el móvil.
 > Proyecto personal. App de escritorio para Windows, en Python. Funciona sin internet y **no guarda fotos**: solo
 > cantidades.
 
+![Una estantería inventada por el simulador, con los montones que encuentra la app](docs/demo.webp)
+
+*Una estantería inventada por el simulador (no es una real), con lo que propone la app al configurarse. Cada
+recuadro es un montón, con el modelo leído y cuántas cajas tiene. En el de «¿Modelo?» no tiene pruebas suficientes y
+pregunta: los modelos de una sola cifra, como el C-EXV 8, los pregunta siempre la primera vez.*
+
 ## Qué hace
 
 - **Se configura sola.** La primera vez lee las cajas y pregunta montón a montón («8 cajas de cian. Compruebe el
@@ -42,6 +48,8 @@ luz, torcidas). Así se mide si la app acierta sin depender de una foto concreta
 | Torcida | 104 | 90 | 91 | 5 | 1 |
 
 Con poca luz lee menos, pero en vez de equivocarse **pregunta**: de 354 montones, solo leyó mal 3.
+
+La imagen de arriba sale de `simulador/imagen.py` (`python simulador/imagen.py docs/demo.webp cerca 2`).
 
 ## Con qué está hecha
 
